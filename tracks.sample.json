@@ -1,0 +1,16 @@
+[
+  { "id": "s1",  "title": "Open Road Ember",   "bpm": 98,  "mood": "Uplifting", "file": "" },
+  { "id": "s2",  "title": "Glass Hours",       "bpm": 72,  "mood": "Cinematic", "file": "" },
+  { "id": "s3",  "title": "Skyline Static",    "bpm": 110, "mood": "Tense",     "file": "" },
+  { "id": "s4",  "title": "Quiet Engine",      "bpm": 66,  "mood": "Warm",      "file": "" },
+  { "id": "s5",  "title": "Harbor Light",      "bpm": 88,  "mood": "Warm",      "file": "" },
+  { "id": "s6",  "title": "Slow Reveal",       "bpm": 80,  "mood": "Cinematic", "file": "" },
+  { "id": "s7",  "title": "Iron Corridor",     "bpm": 120, "mood": "Tense",     "file": "" },
+  { "id": "s8",  "title": "Paper Lanterns",    "bpm": 94,  "mood": "Playful",   "file": "" },
+  { "id": "s9",  "title": "Last Train Home",   "bpm": 70,  "mood": "Dark",      "file": "" },
+  { "id": "s10", "title": "Golden Hour Drive", "bpm": 104, "mood": "Uplifting", "file": "" },
+  { "id": "s11", "title": "Static Bloom",      "bpm": 84,  "mood": "Cinematic", "file": "" },
+  { "id": "s12", "title": "Neon Alibi",        "bpm": 116, "mood": "Dark",      "file": "" },
+  { "id": "s13", "title": "Kitchen Table",     "bpm": 92,  "mood": "Warm",      "file": "" },
+  { "id": "s14", "title": "Small Victories",   "bpm": 100, "mood": "Playful",   "file": "" }
+]

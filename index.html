@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>disabeltz — original music for sync licensing</title>
+<meta name="description" content="Original, sample-free, fully owned instrumentals for film, TV, trailers, ads and games. Browse tracks and request a sync quote.">
+<link rel="canonical" href="https://disabeltz.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="disabeltz — original music for sync licensing">
+<meta property="og:description" content="Original, sample-free, fully owned instrumentals for picture. Browse tracks and request a quote.">
+<meta property="og:url" content="https://disabeltz.com/">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="disabeltz home">
+      <svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><rect x="2" y="9" width="4" height="8" rx="2" fill="#F2A33A"/><rect x="9" y="3" width="4" height="20" rx="2" fill="#F2A33A"/><rect x="16" y="7" width="4" height="12" rx="2" fill="#F2A33A"/><rect x="23" y="11" width="4" height="4" rx="2" fill="#F2A33A"/></svg>
+      <span>disabeltz</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#tracks">Tracks</a>
+      <a href="#about">About</a>
+      <a href="https://instagram.com/disabeltz" rel="noopener">Instagram</a>
+      <a class="btn btn-sm" href="#inquire">Request a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow">Sync licensing · Original · Fully owned</p>
+    <h1>Original music for picture.</h1>
+    <p class="lead">Cue-ready instrumentals for film, TV, trailers, ads and games. Sample-free and fully owned, so clearance stays simple.</p>
+  </div>
+  <div class="hero-bars" id="hero-bars" aria-hidden="true"></div>
+</section>
+
+<section class="strip" aria-label="What you get">
+  <ul class="wrap">
+    <li>100% original compositions</li>
+    <li>No samples</li>
+    <li>Fully owned, no third-party splits</li>
+    <li>Instrumentals and stems on request</li>
+  </ul>
+</section>
+
+<section class="tracks" id="tracks">
+  <div class="wrap">
+    <div class="tracks-head">
+      <div>
+        <h2>Tracks</h2>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by mood"></div>
+    </div>
+
+    <div class="table-scroll" id="table-wrap" hidden>
+      <table class="t">
+        <thead>
+          <tr>
+            <th scope="col" class="c-play"><span class="sr">Play</span></th>
+            <th scope="col" class="c-title">Track</th>
+            <th scope="col" class="c-wave">Preview</th>
+            <th scope="col" class="c-bpm">BPM</th>
+            <th scope="col" class="c-mood">Mood</th>
+            <th scope="col" class="c-add"><span class="sr">Add to quote</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <div class="empty" id="empty" hidden>
+      <h3>New tracks are on the way.</h3>
+      <p>The catalog is being loaded. Tell me about your project and I will send you a few options that fit, with previews.</p>
+      <a class="btn" href="#inquire">Request a quote</a>
+    </div>
+
+    <p class="note">Previews carry the disabeltz tag. Untagged files, instrumentals and stems are sent once terms are agreed. No prices are listed. Everything is quoted on request.</p>
+    <noscript><p class="note">The track list needs JavaScript. You can still use the form below to request music for your project.</p></noscript>
+  </div>
+</section>
+
+<section class="wrap inquire" id="inquire">
+  <div class="inq-copy">
+    <p class="eyebrow">Request a quote</p>
+    <h2>Tell me about your project.</h2>
+    <p class="lead">Share the project, usage and term. One quote covers every track you add.</p>
+    <div class="sl">
+      <h3 id="sl-heading">Tracks in this quote</h3>
+      <ul id="sl-list" hidden></ul>
+      <p id="sl-empty">No tracks added yet. Add some from the list above, or send a general inquiry.</p>
+    </div>
+  </div>
+
+  <form class="inq" id="inq" novalidate>
+    <div class="row">
+      <label>Name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+    </div>
+    <div class="row">
+      <label>Company or production<input type="text" name="company" autocomplete="organization" maxlength="160"></label>
+      <label>Project type
+        <select name="project">
+          <option>Film</option><option>TV / streaming</option><option>Trailer</option><option>Advertising</option><option>Game</option><option>Web / social</option><option>Other</option>
+        </select>
+      </label>
+    </div>
+    <div class="row thirds">
+      <label>Term<input type="text" name="term" placeholder="e.g. 2 years" maxlength="120"></label>
+      <label>Territory<input type="text" name="territory" placeholder="e.g. US" maxlength="120"></label>
+      <label>Budget<input type="text" name="budget" placeholder="Your range" maxlength="120"></label>
+    </div>
+    <label>Usage and media
+      <textarea name="usage" rows="4" maxlength="3000" placeholder="Scene description, media (broadcast, online, theatrical), stems or alternates needed"></textarea>
+    </label>
+    <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn" type="submit" id="send">Request quote</button>
+    <p id="form-status" role="status" aria-live="polite"></p>
+    <p class="fine">Your inquiry goes straight to disabeltz. Nothing is shared or sold. <a href="/privacy.html">Privacy</a></p>
+  </form>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>Music producer.</h2>
+    <p><a href="https://instagram.com/disabeltz" rel="noopener">Follow @disabeltz on Instagram</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> disabeltz. All compositions original and fully owned.</span>
+    <nav aria-label="Footer"><a href="/license.html">License terms</a><a href="/privacy.html">Privacy</a><a href="https://instagram.com/disabeltz" rel="noopener">Instagram</a></nav>
+  </div>
+</footer>
+
+<div class="player" role="region" aria-label="Preview player">
+  <div class="wrap">
+    <button class="p-btn" id="p-btn" type="button" aria-label="Play" disabled>
+      <svg class="i-play" width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5v13l11-6.5z"/></svg>
+      <svg class="i-pause" width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="2" width="4" height="14" rx="1"/><rect x="11" y="2" width="4" height="14" rx="1"/></svg>
+    </button>
+    <div class="p-info">
+      <p class="p-title" id="p-title">Press play on any track</p>
+      <p class="p-sub" id="p-sub">Previews only</p>
+    </div>
+    <div class="p-rail" id="p-rail" aria-hidden="true"><div id="p-bar"></div></div>
+    <a class="btn btn-sm quote-btn" id="quote-btn" href="#inquire" hidden>Quote</a>
+  </div>
+</div>
+<audio id="audio" preload="none"></audio>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
