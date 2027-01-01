@@ -1,0 +1,12 @@
+{
+  // The name must match the Worker's name in the Cloudflare dashboard.
+  "name": "disabeltz",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Only /api/* runs Worker code. Everything else is served as a static file.
+    "run_worker_first": ["/api/*"]
+  }
+}
